@@ -1,0 +1,15 @@
+# Ignore the virtual environment folder
+venv/
+
+# Ignore the massive data files
+*.csv
+*.csv.gz
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore files created by your OS
+.DS_Store
+Thumbs.db
+
